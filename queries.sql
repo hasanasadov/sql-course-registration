@@ -7,7 +7,7 @@ SELECT student_id, full_name, email FROM students ORDER BY full_name, student_id
 SELECT course_code, title, credits FROM courses WHERE credits >= 4 ORDER BY course_code;
 
 -- Q3: Adı verilmiş hərflə başlayan tələbələri tapın (nümunə hərf: A).
-SELECT student_id, full_name FROM students WHERE full_name ILIKE 'A%' ORDER BY full_name;
+SELECT student_id, full_name FROM students WHERE full_name LIKE 'A%' ORDER BY full_name;
 
 -- Q4: Hər qeydiyyatı tələbə, kurs, semestr və qiymətlə göstərin.
 SELECT s.full_name AS student_name, c.title AS course_title, e.semester, e.grade
@@ -28,11 +28,11 @@ SELECT c.course_code, c.title, COUNT(DISTINCT e.student_id) AS student_count
 FROM courses c LEFT JOIN enrollments e ON e.course_code = c.course_code
 GROUP BY c.course_code, c.title ORDER BY c.course_code;
 
--- Q7: Ən azı 3 qiymətləndirilmiş qeydiyyatı olan kursların orta qiymətini göstərin.
+-- Q7: Ən azı 3 fərqli tələbəsi olan kursların orta qiymətini göstərin.
 SELECT c.course_code, c.title, COUNT(e.grade) AS graded_enrollments,
        ROUND(AVG(e.grade), 2) AS average_grade
 FROM courses c JOIN enrollments e ON e.course_code = c.course_code
-GROUP BY c.course_code, c.title HAVING COUNT(e.grade) >= 3
+GROUP BY c.course_code, c.title HAVING COUNT(DISTINCT e.student_id) >= 3
 ORDER BY average_grade DESC, c.course_code;
 
 -- Q8: Payız 2026-da 3-dən çox kurs götürən tələbələri tapın.

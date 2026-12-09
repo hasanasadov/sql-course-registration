@@ -30,7 +30,7 @@ psql -X -v ON_ERROR_STOP=1 -d course_registration -f queries.sql
 - Tələbə–kurs əlaqəsi `enrollments` vasitəsilə çox-çoxdur. `(student_id, course_code, semester)` birincili açarı eyni semestrdə təkrar qeydiyyatı qadağan edir, başqa semestrdə təkrar götürməyə imkan verir.
 - Bir tələbənin telefonları `student_phones` cədvəlində ayrıca saxlanır.
 - Kursun fakültəsi və müəllimin fakültəsi ayrıdır. Müəllim başqa fakültənin kursunu da tədris edə bilər; buna görə `courses.department_id` müəllimin fakültəsindən çıxarılmır.
-- `grade` hələ qiymətləndirilməmiş qeydiyyat üçün `NULL` ola bilər. Q7 yalnız qiyməti olan qeydiyyatları sayır.
+- `grade` hələ qiymətləndirilməmiş qeydiyyat üçün `NULL` ola bilər. Q7 ən azı üç fərqli tələbəsi olan kursları seçir; AVG isə NULL qiymətləri nəzərə almır.
 - Q6 bütün semestrlər üzrə fərqli tələbələri sayır; eyni tələbə kursu ikinci semestrdə götürəndə bir dəfə sayılır.
 - Q9-da müqayisə bütün daxil edilmiş qiymətlərin ümumi ortası ilə aparılır. Q10 qeydiyyatı olmayan tələbələri də sıfır kreditlə göstərir.
 
