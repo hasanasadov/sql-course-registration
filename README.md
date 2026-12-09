@@ -40,4 +40,6 @@ Nümunədə 4 fakültə, 7 müəllim, 16 tələbə, 11 kurs və 57 qeydiyyat var
 
 ## Təqdimat
 
-Bu qovluğu öz GitHub repozitoriyanıza yükləyin və Blackboard-da repozitoriya keçidini təqdim edin. Tapşırıq ən azı üç fərqli gündə altı mənalı commit tələb edir; faktiki işlədiyiniz günlərdə commit edin. Keçmiş tarixli commit yaratmayın. GitHub keçidinin açıq olduğunu gizli brauzer pəncərəsində yoxlayın.
+**GitHub repozitoriyası:** https://github.com/hasanasadov/sql-course-registration
+
+Bu keçidi Blackboard-da təqdim edin. Tapşırıq ən azı üç fərqli gündə altı mənalı commit tələb edir; faktiki işlədiyiniz günlərdə commit edin. Keçmiş tarixli commit yaratmayın. GitHub keçidinin açıq olduğunu gizli brauzer pəncərəsində yoxlayın.
