@@ -13,6 +13,7 @@ Bu layihə universitetin təkrarlanan məlumatlarla dolu qeydiyyat cədvəlini a
 3. `schema.sql` - cədvəlləri silib yenidən yaradır.
 4. `data.sql` - nümunə məlumatları daxil edir.
 5. `queries.sql` - Q1–Q12 sorğuları. Son iki sorğu məlumatı dəyişir.
+6. `verification.sql` - əlavə, məlumatları dəyişməyən yoxlama ssenarisi.
 
 Boş PostgreSQL verilənlər bazası yaradın, sonra bu ardıcıllıqla işlədin:
 
@@ -20,8 +21,11 @@ Boş PostgreSQL verilənlər bazası yaradın, sonra bu ardıcıllıqla işlədi
 createdb course_registration
 psql -X -v ON_ERROR_STOP=1 -d course_registration -f schema.sql
 psql -X -v ON_ERROR_STOP=1 -d course_registration -f data.sql
+psql -X -v ON_ERROR_STOP=1 -d course_registration -f verification.sql  # əlavə yoxlama
 psql -X -v ON_ERROR_STOP=1 -d course_registration -f queries.sql
 ```
+
+`verification.sql` minimum sətir saylarını, iki semestri, boş kursu, qeydiyyatsız tələbəni, bir semestrdə dörddən çox kursu və başqa semestrdə kursun təkrar götürülməsini yoxlayır. Uğurlu sınaqda 4, 7, 16, 11, 57 və 2 saylarını göstərir.
 
 `schema.sql` təkrar işə salına bilər, amma mövcud cədvəlləri və məlumatları silir. Nümunə məlumatı sıfırlamaq üçün `schema.sql` və `data.sql`-i yenidən işlədin.
 
