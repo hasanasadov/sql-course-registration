@@ -14,6 +14,7 @@ Bu layihə universitetin təkrarlanan məlumatlarla dolu qeydiyyat cədvəlini a
 4. `data.sql` - nümunə məlumatları daxil edir.
 5. `queries.sql` - Q1–Q12 sorğuları. Son iki sorğu məlumatı dəyişir.
 6. `verification.sql` - əlavə, məlumatları dəyişməyən yoxlama ssenarisi.
+7. `demo_results.md` - seçilmiş sorğuların nəticələri və qısa izahı.
 
 Boş PostgreSQL verilənlər bazası yaradın, sonra bu ardıcıllıqla işlədin:
 
@@ -42,8 +43,6 @@ psql -X -v ON_ERROR_STOP=1 -d course_registration -f queries.sql
 
 Nümunədə 4 fakültə, 7 müəllim, 16 tələbə, 11 kurs və 57 qeydiyyat var. `HIST250` kursunda qeydiyyat yoxdur; `S116` tələbəsi heç bir kursa yazılmayıb. `S101`, `S102` və `S103` Payız 2026-da üçdən çox kurs götürüb. `S101` üçün `CS101` qiyməti Q11-də 91-dən 94-ə düzəldilir; Q12 `S115`-in `HIST105` qeydiyyatını silir.
 
-## Təqdimat
+## Repozitoriya
 
-**GitHub repozitoriyası:** https://github.com/hasanasadov/sql-course-registration
-
-Bu keçidi Blackboard-da təqdim edin. Tapşırıq ən azı üç fərqli gündə altı mənalı commit tələb edir; faktiki işlədiyiniz günlərdə commit edin. Keçmiş tarixli commit yaratmayın. GitHub keçidinin açıq olduğunu gizli brauzer pəncərəsində yoxlayın.
+https://github.com/hasanasadov/sql-course-registration
